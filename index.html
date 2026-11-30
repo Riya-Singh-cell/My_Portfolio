@@ -29,20 +29,17 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 .r .i{font-size:16px;margin:0 6px}
 /* window */
 #win{position:fixed;z-index:10;left:50%;top:calc(46px + env(safe-area-inset-top,0px));width:min(1120px,88vw);height:min(calc(100dvh - 170px - env(safe-area-inset-top,0px)),720px);transform:translateX(-50%);border-radius:12px;background:var(--main);box-shadow:0 30px 80px rgba(30,25,60,.35),0 0 0 1px rgba(0,0,0,.12);display:flex;flex-direction:column;overflow:hidden;transition:width .35s,height .35s,top .35s,transform .45s cubic-bezier(.5,0,.2,1),opacity .35s,border-radius .3s;transform-origin:center bottom}
-#win.max{width:calc(100vw - 14px);height:calc(100dvh - 104px - env(safe-area-inset-top,0px));top:calc(34px + env(safe-area-inset-top,0px))}
 #win.min{transform:translate(calc(-50% + var(--dx,0px)),var(--dy,0px)) scale(.05);opacity:0;pointer-events:none}
 #win.closed{transform:translateX(-50%) scale(.94);opacity:0;pointer-events:none;visibility:hidden;transition:transform .25s,opacity .25s,visibility 0s .25s}
 .tb{height:40px;flex:none;display:flex;align-items:center;gap:8px;padding:0 14px;background:linear-gradient(#f6f5f3,#eceae7);border-bottom:1px solid var(--line);color:#3a3844;font-size:13px;font-weight:600;position:relative}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tb{background:#2d2d33;color:#ddd}}
 .tl{display:flex;gap:10px;margin-left:auto}
 .tl button{width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.18);padding:0;cursor:pointer;position:relative}
-.tl .c{background:#ff5f57}.tl .x{background:#28c840}
+.tl .c{background:#ff5f57}
 .tl button::after{content:"";position:absolute;inset:3px;opacity:0;background:rgba(0,0,0,.5);border-radius:50%}
 .tl:hover button::after{opacity:.55}
 .tl .c::after{content:"×";inset:0;opacity:1;background:none;border-radius:0;display:grid;place-items:center;color:#7f1d1d;font:700 16px/1 Arial,sans-serif}
 .tl:hover .c::after{opacity:1}
-.tl .x::after{content:"⤢";inset:0;opacity:1;background:none;border-radius:0;display:grid;place-items:center;color:#145d25;font:700 14px/1 Arial,sans-serif}
-.tl:hover .x::after{opacity:1}
 .tt{position:absolute;left:0;right:0;text-align:center;pointer-events:none}
 .body{flex:1;display:grid;grid-template-columns:200px 270px 1fr;min-height:0}
 /* sidebar */
@@ -132,7 +129,7 @@ ul.pl li{margin-bottom:10px}
  <div class="r"><svg class="i" viewBox="0 0 24 24" id="i-wifi"></svg><svg class="i" viewBox="0 0 24 24" id="i-bat"></svg><span id="clock" style="font-size:13px"></span></div></div>
 
 <div id="win" data-m="list" role="application" aria-label="Riya’s Portfolio">
- <div class="tb"><div class="tt">Riya’s Portfolio</div><div class="tl"><button class="c" id="bc" aria-label="Close portfolio window" title="Close portfolio window"></button><button class="x" id="bx" aria-label="Maximize" title="Maximize portfolio window"></button></div></div>
+ <div class="tb"><div class="tt">Riya’s Portfolio</div><div class="tl"><button class="c" id="bc" aria-label="Close portfolio window" title="Close portfolio window"></button></div></div>
  <div class="body"><nav class="side" id="side"></nav><div class="lst" id="lst"></div><div class="mn" id="mn"></div></div>
 </div>
 <div id="dock"></div>
@@ -152,18 +149,18 @@ var P=[
 {n:"PrepWithGenie",c:"AI-Powered Interview Preparation Platform",i:"cap",f:"gen",d:"Built an intelligent interview preparation platform that helps users practice technical interviews, generate learning material and prepare through AI-assisted interactions.",t:["Python","Generative AI","LLMs","NLP"],gh:"https://github.com/Riya-Singh-cell/prepwithgenie"},
 {n:"Face Re-ID Platform",c:"Face Re-Identification System",i:"scan",f:"ml",d:"Developed a computer vision platform focused on identifying and matching individuals across different images and video frames using facial representations and similarity matching.",t:["Python","Computer Vision","Deep Learning","OpenCV"],gh:"https://github.com/Riya-Singh-cell/face-reid-platform"}];
 var X=[["Teams hold data in CSV files but lack quick, trustworthy ways to profile and question it.","Exposing analytics to an AI assistant through well-defined tools.","Designing tool interfaces that a language model can use reliably."],["Models quietly degrade after deployment when incoming data shifts.","Choosing thresholds that flag real drift without false alarms.","Monitoring matters as much as training."],["Planning a trip means juggling routes, weather, flights and places across many tabs.","Coordinating several specialised agents into one coherent itinerary.","How to divide a task between agents and merge their results."],["Medical documents are dense and hard for ordinary readers to search.","Retrieving relevant passages without drifting from what the documents say.","Retrieval quality decides whether a RAG system can be trusted."],["Many people need to talk at once without messages being lost or delayed.","Handling many connections concurrently without corrupting shared state.","Concurrency demands discipline, not just threads."],["Interview preparation is scattered and rarely interactive.","Getting useful, relevant practice rather than generic answers.","Prompt design shapes the quality of everything that follows."],["The same person must be recognised across different images or camera frames.","Matching faces despite changes in angle, light and quality.","How much preprocessing matters in computer vision."]];
-var AB=`<p>Hello! I'm Riya Singh — an AI/ML Engineer, Data Analytics enthusiast and Full-Stack Developer with a deep curiosity for technology and an endless desire to create, explore and learn.</p>
-<p>My journey is driven by one simple belief: every interesting idea has the potential to become something meaningful when curiosity meets consistent effort. I enjoy exploring how technology works, understanding complex problems and transforming innovative ideas into practical solutions.</p>
-<p>My technical interests revolve around Artificial Intelligence, Machine Learning, Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), Agentic AI and Data Analytics. I love experimenting with intelligent systems, discovering patterns in data, building AI-powered applications and exploring how emerging technologies can solve real-world challenges.</p>
-<p>Over time, I've worked on projects involving AI-driven business intelligence, machine learning model monitoring, intelligent resume screening, healthcare information retrieval, multi-agent travel planning and real-time communication systems. I enjoy the complete journey of development — from understanding a problem and designing a solution to building the backend, integrating intelligent capabilities, developing user interfaces and deploying functional applications.</p>
-<p>I also have a strong interest in data analytics because I find it fascinating how raw information can reveal meaningful patterns, uncover hidden insights and support better decisions. For me, data is not just about numbers and visualizations; it's about understanding the story behind the information.</p>
-<p>Beyond the technical world, there is another side of me that is equally important — my creative imagination. I'm deeply interested in filmmaking, film direction, screenplay writing and visual storytelling. I admire the power of cinema to communicate emotions, preserve timeless stories and create experiences that stay with people long after they end.</p>
-<p>One of my biggest dreams is to become a film director and create a grand Ramayan web series, bringing the timeless story of Shri Ram to life with devotion, authenticity, creativity and cinematic excellence. This is more than a creative ambition; it's a vision that gives a deeper purpose to my journey.</p>
-<p>I believe that technology and creativity are not two separate worlds. Both require imagination, patience, experimentation and the courage to bring something that exists only in your mind into reality.</p>
-<p>I'm someone who loves learning beyond boundaries, taking on new challenges, experimenting with ideas and continuously improving. Whether it's exploring a new AI architecture, building a software product, analyzing data or imagining a cinematic world, I find joy in the process of creating something meaningful.</p>
-<p>I'm still exploring, learning and growing, but I know the kind of impact I want to create.</p>
-<p><strong>My philosophy is simple: Think beyond limitations, build with purpose, create with imagination and never stop exploring.</strong></p>
-<p>Welcome to my universe — a little glimpse into my work, my interests, my ambitions and the dreams I'm working towards.</p>`;
+var AB=`<p>Hello! I'm Riya Singh - an AI/ML Engineer, Data Analytics enthusiast and Full-Stack Developer driven by curiosity, innovation and a passion for building intelligent solutions.</p>
+<p>My journey into technology began with a fascination for understanding how things work and how software can solve real-world problems. What started as an interest in programming gradually evolved into a deeper exploration of Artificial Intelligence, Machine Learning, Data Science and Software Engineering.</p>
+<p>Over time, I've developed a strong interest in building applications that combine intelligent algorithms with practical engineering. I enjoy working with Python, exploring machine learning models, experimenting with different algorithms and understanding how data can be transformed into meaningful insights. My experience spans data preprocessing, exploratory data analysis, feature engineering, model development, evaluation and deployment.</p>
+<p>As my interest in AI evolved, I became increasingly fascinated by Generative AI and Large Language Models. Exploring concepts such as Transformers, embeddings, Retrieval-Augmented Generation (RAG), vector databases and AI agents opened up an entirely new dimension of possibilities for me. I enjoy experimenting with frameworks and technologies such as LangChain, LangGraph, FAISS, Hugging Face and Model Context Protocol (MCP) to develop intelligent applications capable of retrieving information, reasoning through tasks and assisting users.</p>
+<p>Data Analytics is another area I particularly enjoy exploring. I find it fascinating how raw datasets can reveal hidden patterns, meaningful relationships and actionable insights. Working with Python, Pandas, NumPy, SQL and data visualization techniques has strengthened my ability to approach problems analytically and make data-driven decisions.</p>
+<p>Alongside AI and analytics, I enjoy Full-Stack Development because it allows me to transform technical ideas into complete, usable products. Working with React, FastAPI, Flask, databases and REST APIs has helped me understand how frontend interfaces, backend services and intelligent systems come together to create functional applications.</p>
+<p>My learning has always been closely connected to building. I've worked on projects involving AI-driven business intelligence, ML model monitoring and drift detection, intelligent resume screening, healthcare RAG systems, multi-agent travel planning, computer vision and real-time communication platforms. Each project has given me an opportunity to explore new architectures, overcome technical challenges and understand the importance of building reliable, scalable and user-focused solutions.</p>
+<p>I also believe that engineering doesn't end when an application starts working. Understanding deployment, API integration, performance, model monitoring, data quality and maintainability is equally important. I continuously try to strengthen my ability to take ideas beyond experimentation and turn them into practical, production-oriented applications.</p>
+<p>What motivates me most is the endless scope of technology. There is always something new to understand, a problem worth solving or an idea waiting to be explored. I enjoy challenging myself with unfamiliar concepts, experimenting with emerging tools and continuously improving my technical and problem-solving abilities.</p>
+<p>My goal is to grow as an AI/ML Engineer, explore advanced Generative AI systems, strengthen my expertise in Data Analytics and build intelligent products that create meaningful real-world impact.</p>
+<p><strong>I believe great engineering is a combination of analytical thinking, technical depth, continuous learning and the courage to turn ambitious ideas into reality.</strong></p>
+<p>Welcome to my universe - a journey through the technologies I explore, the systems I build and the problems I aspire to solve. 😊</p>`;
 var $=function(i){return document.getElementById(i)};
 function sec(t,h){return '<h2>'+t+'</h2>'+h}
 function chips(a){return '<div class="chips">'+a.map(function(x){return '<span class="chip">'+x+'</span>'}).join("")+'</div>'}
@@ -237,8 +234,7 @@ function toDock(){var r=$("d-win").getBoundingClientRect(),w=win.getBoundingClie
 function openW(){win.classList.remove("min","closed");st="open";runState()}
 function minW(){if(st!=="open")return;toDock();win.classList.add("min");st="min";runState()}
 function closeW(){win.classList.add("closed");st="closed";runState()}
-function maxW(){win.classList.toggle("max")}
-$("bc").onclick=closeW;$("bx").onclick=maxW;
+$("bc").onclick=closeW;
 /* dock */
 var D=[["win","Portfolio","lay","#6f63d9",function(){st==="open"?minW():openW()}],["pr","Profile","user","#4f8fd6",function(){openW();setCat(0)}],["pj","Projects","folder","#d9806b",function(){openW();setCat(1)}],["sk","Skills","code","#4aa38a",function(){openW();setCat(2)}],["rs","Resume","file","#8a8f9c",function(){openW();setCat(5);setItem(2,true)}],["gh","GitHub","gh","#262a36",null,G],["li","LinkedIn","li","#3b6fb6",function(){PROFILE.linkedin?window.open(PROFILE.linkedin,"_blank"):(openW(),setCat(5),setItem(1,true))}],["ct","Contact","mail","#c0749f",function(){openW();setCat(5)}]];
 $("dock").innerHTML=D.map(function(d){return d[5]?'<a class="dk" id="d-'+d[0]+'" data-tip="'+d[1]+'" href="'+d[5]+'" target="_blank" rel="noopener" style="background:'+d[3]+'">'+ic(d[2])+'</a>':'<button class="dk" id="d-'+d[0]+'" data-tip="'+d[1]+'" aria-label="'+d[1]+'" style="background:'+d[3]+'">'+ic(d[2])+'</button>'}).join("");
