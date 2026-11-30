@@ -62,8 +62,11 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 .mn>div{max-width:680px;animation:fi .25s}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}}
 .mn h1{font:700 30px/1.15 Inter;letter-spacing:-.02em;margin:0 0 6px}
+.mn .bio-story h1{font:700 clamp(34px,4vw,48px)/1.1 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:var(--acc);margin:0 0 24px}
+.mn .bio-story h1::after{content:"";display:block;width:76px;height:4px;margin-top:16px;border-radius:4px;background:linear-gradient(90deg,var(--acc),#d980b6)}
 .mn h2{font:600 12px Inter;letter-spacing:.07em;text-transform:uppercase;color:var(--acc);margin:26px 0 8px}
 .sub{color:var(--mut);margin:0 0 6px;font-size:15px}
+.hero-quote{font:italic 600 clamp(21px,2.4vw,30px)/1.4 Georgia,"Times New Roman",serif;color:var(--acc);letter-spacing:-.02em;max-width:34ch;margin:12px 0 22px}
 .mn p{margin:0 0 12px}.mn a{color:var(--acc);font-weight:500}
 .back{display:none;border:0;background:none;color:var(--acc);font:500 14px Inter;padding:0 0 14px;cursor:pointer;align-items:center;gap:4px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -173,20 +176,21 @@ function proj(i){return function(){var p=P[i],x=X[i];return head(p.n,p.c)+sec("O
 var PI=NEW.map(function(n){return ["file",n[0],n[1]||"Project",stub(n[0],n[1])]}).concat(P.map(function(p,i){return ["file",p.n,p.c,proj(i)]}));
 var CAT=[
 ["Profile","user",[
- ["user","About Me","Who I am and what I do",function(){return head("Hi, I’m Riya Singh.","AI/ML &amp; Data Analytics Engineer")+'<div class="ph"><img alt="Riya Singh" src="'+PHOTO+'"><p style="margin:0">Building intelligent solutions with AI. I’m passionate about transforming data into meaningful insights and ideas into intelligent, real-world applications.</p></div>'+sec("Expertise","<p>My expertise spans Machine Learning, Generative AI, LLM-powered systems and Data Analytics.</p>")+sec("Academics","<p>B.Tech in Computer Science and Engineering, SRM University AP · CGPA 9.22 / 10.0</p>")+"<h2>INTERESTS</h2>"+chips(["Machine Learning","Deep Learning","Generative AI","Large Language Models","RAG Systems","GraphRAG","Agentic AI","Natural Language Processing","Data Analytics","MLOps","Cloud Computing","Computer Vision"]) }],
- ["book","Biography","My story in full",function(){return head("The Story Behind the Explorer")+AB}],
- ["cap","Education","SRM University AP",function(){return head("Education","B.Tech in Computer Science and Engineering")+'<p>SRM University AP · Cloud Computing specialization<br>August 2023 – August 2027<br><b>CGPA: 9.22 / 10.0</b></p>'+sec("Class XII",'<p>CBSE · 2023 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 93.4%</b></p>')+sec("Class X",'<p>CBSE · 2021 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 99%</b></p>')+sec("Relevant coursework",chips(["Data Structures &amp; Algorithms","Database Management Systems","Operating Systems","Machine Learning","Cloud Computing","Probability &amp; Statistics","Computer Networks"]))}],
+ ["user","About Me","Who I am and what I do",function(){return head("Hi, I’m Riya Singh.","AI/ML &amp; Data Analytics Engineer")+'<p class="hero-quote">Still learning, still building, still becoming everything I once imagined.</p>'+'<div class="ph"><img alt="Riya Singh" src="'+PHOTO+'"><p style="margin:0">Building intelligent solutions with AI. I’m passionate about transforming data into meaningful insights and ideas into intelligent, real-world applications.</p></div>'+sec("Expertise","<p>My expertise spans Machine Learning, Generative AI, LLM-powered systems and Data Analytics.</p>")+sec("Academics","<p>B.Tech in Computer Science and Engineering, SRM University AP</p>")+"<h2>INTERESTS</h2>"+chips(["Machine Learning","Deep Learning","Generative AI","Large Language Models","RAG Systems","GraphRAG","Agentic AI","Natural Language Processing","Data Analytics","MLOps","Cloud Computing","Computer Vision"]) }],
+ ["book","Biography","My story in full",function(){return '<div class="bio-story">'+head("The Story Behind the Explorer")+AB+'</div>'}],
+ ["cap","Education","SRM University AP",function(){return head("Education","B.Tech in Computer Science and Engineering")+'<p>SRM University AP<br>August 2023 – August 2027<br><b>CGPA: 9.22 / 10.0</b></p>'+sec("Class XII",'<p>CBSE · 2023 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 93.4%</b></p>')+sec("Class X",'<p>CBSE · 2021 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 99%</b></p>')+sec("Relevant coursework",chips(["Data Structures &amp; Algorithms","Database Management Systems","Operating Systems","Machine Learning","Cloud Computing","Probability &amp; Statistics","Computer Networks"]))}],
  ["spark","Currently Learning","What I’m exploring",function(){return head("Currently learning")+ul(["Advanced LLM architectures, fine-tuning and model optimization","Agentic AI workflows and autonomous AI systems","Advanced RAG techniques and GraphRAG","LLM evaluation, observability and optimization","Cloud deployment and scalable AI infrastructure","Production-ready AI engineering and MLOps"])}]]],
 ["Projects","folder",PI],
 ["Skills","code",[
  ["code","Programming Languages","Python, Java, C, SQL, JavaScript",sk("Programming Languages","The languages I build with",["Python","Java","C","SQL","JavaScript"],0)],
  ["globe","Web Development","React, FastAPI, Flask, HTML, CSS",sk("Web Development","From APIs to interfaces",["HTML","CSS","React","FastAPI","Flask"],1)],
  ["cpu","AI &amp; Machine Learning","ML, NLP, Scikit-learn, Pandas, NumPy",sk("AI &amp; Machine Learning","Models, data and analysis",["Machine Learning","Deep Learning","NLP","Scikit-learn","TensorFlow","PyTorch","Pandas","NumPy"],2)],
+ ["db","Data Analytics","Pandas, SQL, EDA, data visualization",sk("Data Analytics","Finding insight in data",["Pandas","NumPy","SQL","Data Cleaning","EDA","Data Visualization","Statistical Analysis","Data Profiling"],4)],
  ["spark","Generative AI","LLMs, RAG, LangChain, FAISS",sk("Generative AI","LLM-powered applications",["LLMs","RAG","LangChain","FAISS","Hugging Face","MCP","Embeddings"],3)],
  ["db","Databases","MySQL, PostgreSQL, MongoDB, SQLite",sk("Databases","Where the data lives",["MySQL","SQL","PostgreSQL","MongoDB","SQLite"],4)],
  ["wrench","Tools","Git, GitHub, Postman, Docker, AWS",sk("Tools","Day-to-day tooling",["Git","GitHub","Postman","Docker","AWS"],5)]]],
 ["My Journey","route",[
- ["cap","Academic Journey","SRM University AP",function(){return head("Academic journey")+tline([["AUGUST 2023 – AUGUST 2027","B.Tech, Computer Science and Engineering","SRM University AP · Cloud Computing specialization · CGPA 9.22 / 10.0"]])+"<h2>Class XII</h2><p>CBSE · 2023 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 93.4%</b></p><h2>Class X</h2><p>CBSE · 2021 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 99%</b></p>" }],
+ ["cap","Academic Journey","SRM University AP",function(){return head("Academic journey")+tline([["AUGUST 2023 – AUGUST 2027","B.Tech, Computer Science and Engineering","SRM University AP · CGPA 9.22 / 10.0"]])+"<h2>Class XII</h2><p>CBSE · 2023 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 93.4%</b></p><h2>Class X</h2><p>CBSE · 2021 · Ambuja Vidya Niketan, Upparwahi<br><b>Academic Score: 99%</b></p>" }],
  ["clock","Learning Timeline","Roles and experience",function(){return head("Learning timeline")+tline([["JANUARY 2025 – MARCH 2026","Webmaster","ACM Student Chapter, SRM University AP · Managed web presence, content updates and digital communication"],["APRIL 2025 – JANUARY 2026","McCarthy Lab Associate","Next Tech Lab · Technical research, emerging technologies and hands-on development"],["JUNE – SEPTEMBER 2025","AI/ML Intern","Labmentix · Python, Pandas and SQL for preprocessing, EDA and machine learning workflows"]])}],
  ]],
 ["Achievements","award",[
@@ -239,6 +243,6 @@ var dock=$("dock"),dks=dock.querySelectorAll(".dk");
 dock.onmousemove=function(e){dks.forEach(function(k){var r=k.getBoundingClientRect(),x=Math.abs(e.clientX-(r.left+r.width/2)),s=1+.55*Math.max(0,1-x/120);k.style.transform="scale("+s+")";k.style.margin="0 "+((s-1)*14)+"px"})};
 dock.onmouseleave=function(){dks.forEach(function(k){k.style.transform="";k.style.margin=""})};
 function tick(){var d=new Date();$("clock").innerHTML='<span class="t2">'+d.toLocaleDateString([], {weekday:"short",month:"short",day:"numeric"})+"&nbsp; </span>"+d.toLocaleTimeString([], {hour:"numeric",minute:"2-digit"})}tick();setInterval(tick,15000);
-setCat(0);win.dataset.m=window.innerWidth<=800?"list":"content";runState();
+setCat(0);win.dataset.m=window.innerWidth<=800?"list":"content";closeW();
 </script>
 </body></html>
