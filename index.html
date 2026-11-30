@@ -34,11 +34,15 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 #win.closed{transform:translateX(-50%) scale(.94);opacity:0;pointer-events:none;visibility:hidden;transition:transform .25s,opacity .25s,visibility 0s .25s}
 .tb{height:40px;flex:none;display:flex;align-items:center;gap:8px;padding:0 14px;background:linear-gradient(#f6f5f3,#eceae7);border-bottom:1px solid var(--line);color:#3a3844;font-size:13px;font-weight:600;position:relative}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tb{background:#2d2d33;color:#ddd}}
-.tl{display:flex;gap:8px}
-.tl button{width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,.18);padding:0;cursor:pointer;position:relative}
-.tl .c{background:#ff5f57}.tl .m{background:#febc2e}.tl .x{background:#28c840}
+.tl{display:flex;gap:10px;margin-left:auto}
+.tl button{width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.18);padding:0;cursor:pointer;position:relative}
+.tl .c{background:#ff5f57}.tl .x{background:#28c840}
 .tl button::after{content:"";position:absolute;inset:3px;opacity:0;background:rgba(0,0,0,.5);border-radius:50%}
 .tl:hover button::after{opacity:.55}
+.tl .c::after{content:"×";inset:0;opacity:1;background:none;border-radius:0;display:grid;place-items:center;color:#7f1d1d;font:700 16px/1 Arial,sans-serif}
+.tl:hover .c::after{opacity:1}
+.tl .x::after{content:"⤢";inset:0;opacity:1;background:none;border-radius:0;display:grid;place-items:center;color:#145d25;font:700 14px/1 Arial,sans-serif}
+.tl:hover .x::after{opacity:1}
 .tt{position:absolute;left:0;right:0;text-align:center;pointer-events:none}
 .body{flex:1;display:grid;grid-template-columns:200px 270px 1fr;min-height:0}
 /* sidebar */
@@ -128,7 +132,7 @@ ul.pl li{margin-bottom:10px}
  <div class="r"><svg class="i" viewBox="0 0 24 24" id="i-wifi"></svg><svg class="i" viewBox="0 0 24 24" id="i-bat"></svg><span id="clock" style="font-size:13px"></span></div></div>
 
 <div id="win" data-m="list" role="application" aria-label="Riya’s Portfolio">
- <div class="tb"><div class="tl"><button class="c" id="bc" aria-label="Close"></button><button class="m" id="bm" aria-label="Minimize"></button><button class="x" id="bx" aria-label="Maximize"></button></div><div class="tt">Riya’s Portfolio</div></div>
+ <div class="tb"><div class="tt">Riya’s Portfolio</div><div class="tl"><button class="c" id="bc" aria-label="Close portfolio window" title="Close portfolio window"></button><button class="x" id="bx" aria-label="Maximize" title="Maximize portfolio window"></button></div></div>
  <div class="body"><nav class="side" id="side"></nav><div class="lst" id="lst"></div><div class="mn" id="mn"></div></div>
 </div>
 <div id="dock"></div>
@@ -234,7 +238,7 @@ function openW(){win.classList.remove("min","closed");st="open";runState()}
 function minW(){if(st!=="open")return;toDock();win.classList.add("min");st="min";runState()}
 function closeW(){win.classList.add("closed");st="closed";runState()}
 function maxW(){win.classList.toggle("max")}
-$("bc").onclick=closeW;$("bm").onclick=minW;$("bx").onclick=maxW;
+$("bc").onclick=closeW;$("bx").onclick=maxW;
 /* dock */
 var D=[["win","Portfolio","lay","#6f63d9",function(){st==="open"?minW():openW()}],["pr","Profile","user","#4f8fd6",function(){openW();setCat(0)}],["pj","Projects","folder","#d9806b",function(){openW();setCat(1)}],["sk","Skills","code","#4aa38a",function(){openW();setCat(2)}],["rs","Resume","file","#8a8f9c",function(){openW();setCat(5);setItem(2,true)}],["gh","GitHub","gh","#262a36",null,G],["li","LinkedIn","li","#3b6fb6",function(){PROFILE.linkedin?window.open(PROFILE.linkedin,"_blank"):(openW(),setCat(5),setItem(1,true))}],["ct","Contact","mail","#c0749f",function(){openW();setCat(5)}]];
 $("dock").innerHTML=D.map(function(d){return d[5]?'<a class="dk" id="d-'+d[0]+'" data-tip="'+d[1]+'" href="'+d[5]+'" target="_blank" rel="noopener" style="background:'+d[3]+'">'+ic(d[2])+'</a>':'<button class="dk" id="d-'+d[0]+'" data-tip="'+d[1]+'" aria-label="'+d[1]+'" style="background:'+d[3]+'">'+ic(d[2])+'</button>'}).join("");
