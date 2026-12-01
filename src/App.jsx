@@ -104,7 +104,7 @@ const QuickView = ({ onClose }) => (
         },
         {
           title: 'Projects',
-          items: ['GradientHarbor — AI Business Intelligence + MCP', 'ModelWatch — ML Monitoring & Drift Detection', 'TalentSync AI — Resume Screening with FAISS', 'MediBridge AI — Healthcare RAG Platform', 'WanderMind — AI Travel Planner'],
+          items: ['GradientHarbor — AI Business Intelligence + MCP', 'ModelWatch — ML Monitoring & Drift Detection', 'WanderMind — AI Multi-Agent Travel Planner', 'MediBridge AI — Healthcare RAG Platform', 'RealTimeChatSystem — Real-Time Communication', 'PrepWithGenie — AI Interview Preparation', 'Face Re-ID Platform — Computer Vision'],
         },
         {
           title: 'Experience',
@@ -156,7 +156,7 @@ const QuickView = ({ onClose }) => (
       ))}
 
       <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', marginTop: '24px' }}>
-        <a href="https://github.com/riyasingh99" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/Riya-Singh-cell" target="_blank" rel="noopener noreferrer"
           style={{ color: '#39DDF2', textDecoration: 'none', fontSize: '14px', border: '1px solid rgba(57,221,242,0.3)', padding: '8px 20px', borderRadius: '20px' }}>
           GitHub ↗
         </a>

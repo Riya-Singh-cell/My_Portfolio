@@ -11,10 +11,10 @@ const EXPERIENCES = [
     color: '#FF8A65',
     icon: '🧪',
     responsibilities: [
-      'Developed and deployed machine learning pipelines for real-world client projects.',
-      'Worked on data preprocessing, feature engineering, and model evaluation tasks.',
-      'Collaborated with the engineering team to integrate AI models into production systems.',
-      'Contributed to research and experimentation with LLM-based solutions.',
+      'Worked on practical AI/ML tasks involving data preprocessing and exploratory data analysis.',
+      'Used Python, Pandas, and SQL to manipulate datasets and extract meaningful insights.',
+      'Supported machine learning workflows and model development.',
+      'Translated raw data into actionable information for practical applications.',
     ],
     tech: ['Python', 'Machine Learning', 'FastAPI', 'Data Analysis', 'LLMs'],
   },
@@ -23,22 +23,22 @@ const EXPERIENCES = [
     role: 'McCarthy Lab Associate',
     org: 'Next Tech Lab',
     duration: 'April 2025 – January 2026',
-    type: 'Research Lab',
+    type: 'Technical Lab',
     color: '#80DEEA',
     icon: '🔬',
     responsibilities: [
-      'Conducted applied research in AI, machine learning, and emerging technologies within the McCarthy Lab.',
-      'Collaborated with peers on building, testing, and presenting technical projects.',
-      'Contributed to lab-driven initiatives exploring Generative AI and language model applications.',
-      'Participated in knowledge-sharing sessions and technical workshops within the lab.',
+      'Contributed to technical research and development activities exploring emerging technologies.',
+      'Strengthened practical engineering skills through hands-on technical initiatives.',
+      'Collaborated with peers on development projects and knowledge-sharing sessions.',
+      'Participated in learning experiments and improved problem-solving abilities.',
     ],
-    tech: ['AI Research', 'Generative AI', 'Python', 'LLMs', 'Multi-Agent Systems'],
+    tech: ['Generative AI', 'Python', 'LLMs', 'Multi-Agent Systems'],
   },
   {
     id: 3,
     role: 'Webmaster',
     org: 'ACM Student Chapter, SRM University AP',
-    duration: '2024 – 2025',
+    duration: 'January 2025 – March 2026',
     type: 'Leadership Role',
     color: '#CE93D8',
     icon: '🌐',
@@ -202,7 +202,7 @@ const ExperiencePage = ({ onBack }) => (
           maxWidth: '580px',
           margin: '0 auto 44px',
         }}>
-          Professional missions, research expeditions, and leadership roles — each one
+          Professional missions, technical collaborations, and leadership roles — each one
           building a stronger foundation for the journey ahead.
         </p>
       </FadeItem>

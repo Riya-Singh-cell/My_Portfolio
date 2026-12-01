@@ -5,11 +5,11 @@ const ACHIEVEMENTS = [
   {
     id: 1,
     icon: '🥈',
-    title: '2nd Prize — Hackathon',
-    org: 'Team Coffee Overflow',
-    desc: 'Secured second prize with Team Coffee Overflow at a competitive coding hackathon, demonstrating strong problem-solving and collaborative development skills under time pressure.',
+    title: 'CODE FOR CONNECTION',
+    org: 'Coding Club, SRM University AP',
+    desc: 'Secured 2nd Place with Team Coffee Overflow in a 12-hour hackathon among 50+ participating teams. Developed an innovative solution focused on strengthening human connections and promoting well-being through technology.',
     color: '#FFD54F',
-    year: '2024',
+    year: '2026',
     badge: 'Competition',
   },
   {
@@ -31,16 +31,6 @@ const ACHIEVEMENTS = [
     color: '#CE93D8',
     year: '2024',
     badge: 'Community',
-  },
-  {
-    id: 4,
-    icon: '🚀',
-    title: 'ROCS Event Involvement',
-    org: 'SRM University AP',
-    desc: 'Actively participated in and contributed to ROCS (Research-Oriented Computer Science) events, collaborating on research discussions and practical technology demonstrations.',
-    color: '#A5D6A7',
-    year: '2024',
-    badge: 'Research',
   },
   {
     id: 5,

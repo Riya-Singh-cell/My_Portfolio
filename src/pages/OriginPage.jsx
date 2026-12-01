@@ -11,6 +11,15 @@ const interests = [
   { icon: '☁️', label: 'Cloud Computing' },
 ];
 
+const learningTopics = [
+  'Advanced LLM architectures, fine-tuning, and model optimization',
+  'Agentic AI workflows and autonomous AI systems',
+  'Advanced RAG techniques and GraphRAG',
+  'LLM evaluation, observability, and optimization',
+  'Cloud deployment and scalable AI infrastructure',
+  'Production-ready AI engineering and MLOps',
+];
+
 const AvatarIllustration = () => (
   <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg" width="180" height="198">
     <defs>
@@ -189,6 +198,28 @@ const OriginPage = ({ onBack }) => (
       </FadeItem>
 
       <SectionDivider color="#4FC3F7" />
+
+      <FadeItem>
+        <Card accentColor="#4FC3F7" style={{ marginBottom: '24px' }}>
+          <h3 style={{
+            fontFamily: 'var(--font-display)',
+            fontSize: '14px',
+            color: '#4FC3F7',
+            letterSpacing: '0.15em',
+            marginBottom: '14px',
+          }}>
+            📖 CURRENTLY LEARNING
+          </h3>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px' }}>
+            {learningTopics.map((topic) => (
+              <div key={topic} style={{ display: 'flex', gap: '8px', color: 'rgba(248,247,255,0.72)', fontSize: '13px', lineHeight: 1.6 }}>
+                <span style={{ color: '#4FC3F7' }}>▸</span>
+                {topic}
+              </div>
+            ))}
+          </div>
+        </Card>
+      </FadeItem>
 
       {/* Interests */}
       <FadeItem>

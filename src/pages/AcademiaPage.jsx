@@ -114,6 +114,7 @@ const AcademiaPage = ({ onBack }) => (
                 {[
                   { label: 'Duration', value: '2023–2027' },
                   { label: 'Expected Graduation', value: 'Aug 2027' },
+                  { label: 'CGPA', value: '9.23 / 10' },
                   { label: 'Location', value: 'Andhra Pradesh, India' },
                 ].map((item) => (
                   <div key={item.label} style={{
@@ -145,6 +146,28 @@ const AcademiaPage = ({ onBack }) => (
             </div>
           </div>
         </motion.div>
+      </FadeItem>
+
+      {/* School education */}
+      <FadeItem>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+          gap: '14px',
+          marginTop: '24px',
+        }}>
+          {[
+            { level: 'Class XII', board: 'CBSE · 2023', score: '93.4%', school: 'Ambuja Vidya Niketan, Upparwahi' },
+            { level: 'Class X', board: 'CBSE · 2021', score: '99%', school: 'Ambuja Vidya Niketan, Upparwahi' },
+          ].map((item) => (
+            <Card key={item.level} accentColor="#CE93D8">
+              <div style={{ fontSize: '11px', color: 'rgba(198,167,255,0.55)', letterSpacing: '0.12em', marginBottom: '8px' }}>{item.board}</div>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '16px', color: '#CE93D8', marginBottom: '6px' }}>{item.level}</h3>
+              <div style={{ fontSize: '24px', color: '#F4A9FF', fontWeight: 700, marginBottom: '6px' }}>{item.score}</div>
+              <p style={{ fontSize: '13px', color: 'rgba(248,247,255,0.65)' }}>{item.school}</p>
+            </Card>
+          ))}
+        </div>
       </FadeItem>
 
       <SectionDivider color="#CE93D8" />
@@ -187,7 +210,7 @@ const AcademiaPage = ({ onBack }) => (
             gap: '14px',
           }}>
             {[
-              { icon: '🔬', title: 'Research Oriented', desc: 'Active involvement in research-oriented CS initiatives and labs including Next Tech Lab\'s McCarthy Lab' },
+              { icon: '🤖', title: 'AI & LLM Focus', desc: 'Hands-on work across machine learning, generative AI, RAG, autonomous agents, and production AI systems' },
               { icon: '☁️', title: 'Cloud Specialization', desc: 'Deep specialization in Cloud Computing alongside strong CS fundamentals and system design' },
               { icon: '🤝', title: 'Community Leader', desc: 'ACM Student Chapter Webmaster and technical event organizer across the university' },
               { icon: '💡', title: 'Project-Driven Learning', desc: 'Applied every concept through real-world AI, ML and full-stack engineering projects' },
