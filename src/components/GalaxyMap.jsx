@@ -533,7 +533,7 @@ const NavBar = ({ onHome }) => (
     </div>
     <div style={{ display: 'flex', gap: '10px' }}>
       <NavBtn onClick={onHome} label="🏠 Home" />
-      <NavBtn isLink href="/resume.pdf" label="📄 Resume" />
+      <NavBtn isLink href="/Riya%20Singh%20Resume.pdf" label="📄 Resume" />
     </div>
   </motion.nav>
 );

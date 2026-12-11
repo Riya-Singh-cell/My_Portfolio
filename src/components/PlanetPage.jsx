@@ -96,7 +96,7 @@ const PlanetPage = ({ onBack, children, accentColor = '#8C4DFF', title, subtitle
         </div>
 
         <a
-          href="/resume.pdf"
+          href="/Riya%20Singh%20Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           style={{

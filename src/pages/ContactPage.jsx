@@ -35,7 +35,7 @@ const LINKS = [
     icon: '📄',
     label: 'Resume',
     value: 'Download PDF',
-    href: '/resume.pdf',
+    href: '/Riya%20Singh%20Resume.pdf',
     color: '#A5D6A7',
     desc: 'Full professional profile',
     download: true,

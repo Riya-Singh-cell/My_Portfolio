@@ -561,7 +561,7 @@ const LandingPage = ({ onEnter }) => {
         </button>
 
         <a
-          href="/resume.pdf"
+          href="/Riya%20Singh%20Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           style={{

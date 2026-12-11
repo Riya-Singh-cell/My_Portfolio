@@ -164,7 +164,7 @@ const QuickView = ({ onClose }) => (
           style={{ color: '#80DEEA', textDecoration: 'none', fontSize: '14px', border: '1px solid rgba(128,222,234,0.3)', padding: '8px 20px', borderRadius: '20px' }}>
           LinkedIn ↗
         </a>
-        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer"
+        <a href="/Riya%20Singh%20Resume.pdf" target="_blank" rel="noopener noreferrer"
           style={{ color: '#CE93D8', textDecoration: 'none', fontSize: '14px', border: '1px solid rgba(206,147,216,0.3)', padding: '8px 20px', borderRadius: '20px' }}>
           Resume ↗
         </a>
