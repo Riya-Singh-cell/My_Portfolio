@@ -4,24 +4,6 @@ import PlanetPage, { StaggerContainer, FadeItem, TechBadge } from '../components
 
 const PROJECTS = [
   {
-    id: 'bulkhead',
-    name: 'Bulkhead',
-    tagline: 'AI Agent Security & MCP Governance Platform',
-    icon: '🛡️',
-    color: '#80CBC4',
-    description:
-      'A centralized security and governance platform for AI agents and MCP-based systems, providing agent authentication, least-privilege tool access, trusted upstream registration, and secure gateway enforcement.',
-    tech: ['Python', 'FastAPI', 'React', 'TypeScript', 'MCP', 'OPA/Rego', 'SQLAlchemy', 'Prometheus'],
-    features: [
-      'Agent authentication and least-privilege tool access',
-      'Four information-flow labels—PUBLIC, PRIVATE, UNTRUSTED, and SENSITIVE—to govern data across agent sessions',
-      'Server-bound manifest verification with quarantine, administrator approval, revocation, and emergency-disable workflows',
-      'Approval workflows and hash-chained audit logs for security decisions and administrative actions',
-    ],
-    github: 'https://github.com/Riya-Singh-cell/bulkhead',
-    demo: null,
-  },
-  {
     id: 'gradientharbor',
     name: 'GradientHarbor',
     tagline: 'AI-Driven Business Intelligence & DataPilot MCP',
